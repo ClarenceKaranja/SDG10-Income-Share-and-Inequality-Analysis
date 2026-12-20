@@ -1,0 +1,29 @@
+[
+  {
+    "code": "SI.DST.FRST.20",
+    "file": "data/raw/SI.DST.FRST.20.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SI.DST.FRST.20?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-20",
+    "sha256": "9df098b880d8030fb3fdfacb1aa97c7521e048b28fed7d56448d1c9737d7fe7f",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "SI.DST.05TH.20",
+    "file": "data/raw/SI.DST.05TH.20.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SI.DST.05TH.20?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-20",
+    "sha256": "2a5155e4522610dfa6ef4ba0074f4fabb14e25afea73cb2dda171850f7e1b265",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "SI.DST.10TH.10",
+    "file": "data/raw/SI.DST.10TH.10.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SI.DST.10TH.10?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-20",
+    "sha256": "9464bbbe5ad1a8057e67f518cb2961ad5ee7694a24645fbc236f1f86dec583fe",
+    "licence": "CC BY 4.0"
+  }
+]
